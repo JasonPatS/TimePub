@@ -1,0 +1,19 @@
+# 1. Set the default behavior for all files
+* text=auto eol=lf
+
+# 2. Explicitly mark files that MUST have CRLF line endings on checkout (Windows)
+# Useful for Visual Studio solution/project files, Windows batch files, etc.
+*.sln text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 3. Explicitly mark files that MUST have LF line endings on checkout (Unix scripts)
+# This is a safety measure to prevent shell scripts from breaking on Windows.
+*.sh text eol=lf
+
+# 4. Explicitly mark binary files to prevent corruption and conversion
+# 'binary' is an alias for -text -diff -merge
+*.jpg binary
+*.png binary
+*.dll binary
+*.exe binary

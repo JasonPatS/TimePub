@@ -1,0 +1,32 @@
+{
+    // ------------------------------------------------------------------
+    // 1. General File & Editor Cleanup (Apply to all files)
+    // ------------------------------------------------------------------
+    // Automatically removes spaces/tabs at the end of a line when saving (Fixes Flake8 W291).
+    "files.trimTrailingWhitespace": true,
+    // Automatically ensures the file ends with a single blank line (Fixes Flake8 W292).
+    "files.insertFinalNewline": true,
+    // Set visual vertical rulers to help manage line length (PEP 8 is 79/80 chars).
+    "editor.rulers": [
+        79,
+        100
+    ],
+    // ------------------------------------------------------------------
+    // 2. Python-Specific Configuration
+    // ------------------------------------------------------------------
+    // **IMPORTANT:** Use the [python] block to apply rules only to Python files
+    "[python]": {
+        // Enables automatic formatting on save for Python files.
+        "editor.formatOnSave": true,
+        // Specifies the Black Formatter extension as the tool to use for auto-formatting.
+        // Requires the 'Black Formatter' extension (ms-python.black-formatter) to be installed.
+        "editor.defaultFormatter": "ms-python.black-formatter"
+    },
+    // ------------------------------------------------------------------
+    // 3. Flake8 Linter (For Quality Checks)
+    // ------------------------------------------------------------------
+    // Activates Flake8 for background checking of style and potential bugs (E/F codes).
+    "python.linting.flake8Enabled": true,
+    // Optional: If VS Code can't find Flake8 in your venv, provide the explicit path.
+    // "python.linting.flake8Path": "/path/to/your/venv/bin/flake8" 
+}
